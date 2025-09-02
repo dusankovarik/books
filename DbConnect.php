@@ -4,7 +4,7 @@ class DbConnect {
     private $server = 'localhost';
     private $dbname = 'u538914183_books';
     private $user = 'u538914183_books';
-    private $pass = 'ELWF9WckMXqj';
+    private $pass = '';
     private $options = array(
     PDO::ATTR_ERRMODE => PDO::ERRMODE_EXCEPTION,
     PDO::ATTR_EMULATE_PREPARES => false,
